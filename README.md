@@ -8,4 +8,6 @@ Funniest one-line alarm clock review, for the make.fun competition.
 
 Competition: https://make.fun/competitions/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5
 
+Bounty: [https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5)
+
 Run `python3 main.py`; it writes the entry line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
